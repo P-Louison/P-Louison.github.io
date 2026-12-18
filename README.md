@@ -1,6 +1,6 @@
 # Portfolio de Perrier Louison
 
-Le portfolio est écrit en PHP avec des sections séparées dans `includes/`. GitHub Pages ne pouvant pas exécuter PHP, le workflow GitHub Actions génère automatiquement un site HTML statique à chaque publication.
+Le portfolio est écrit en PHP avec des sections séparées dans `includes/`. GitHub Pages ne pouvant pas exécuter PHP, le script de génération produit le site HTML statique dans `dist/` et un `index.html` à la racine.
 
 ## Tester ou générer le site
 
